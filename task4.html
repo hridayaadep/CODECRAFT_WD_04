@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Portfolio</title>
+
+<style>
+/* ------------------ BASIC SETTINGS ------------------ */
+body{
+    margin:0;
+    font-family: Arial, Helvetica, sans-serif;
+    background:#0c0523;
+    color:white;
+}
+
+/* ------------------ NAVBAR ------------------ */
+nav{
+    background:#12093b;
+    padding:15px 0;
+    text-align:center;
+}
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 15px;
+    font-weight:bold;
+}
+nav a:hover{
+    color:#ffd83e;
+}
+
+/* ------------------ HERO ------------------ */
+.hero{
+    display:flex;
+    flex-wrap:wrap;
+    align-items:center;
+    justify-content:space-around;
+    padding:60px 20px;
+}
+.hero-text{
+    max-width:500px;
+}
+.hero-text h1{
+    color:#ffd83e;
+    font-size:42px;
+}
+.hero-text p{
+    font-size:18px;
+}
+.hero img{
+    width:250px;
+    border-radius:50%;
+    border:5px solid #ffd83e;
+}
+
+/* ------------------ SECTIONS ------------------ */
+section{
+    padding:50px 20px;
+    max-width:1100px;
+    margin:auto;
+}
+h2{
+    color:#ffd83e;
+    border-bottom:2px solid #ffd83e;
+    width:fit-content;
+    padding-bottom:5px;
+}
+
+/* ------------------ SKILLS ------------------ */
+.skills span{
+    display:inline-block;
+    background:#301b94;
+    padding:8px 14px;
+    border-radius:20px;
+    margin:10px 5px;
+}
+
+/* ------------------ PROJECT CARDS ------------------ */
+.projects{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+.card{
+    background:#160b42;
+    padding:20px;
+    border-radius:12px;
+}
+.card h3{
+    color:#ffd83e;
+}
+
+/* ------------------ CONTACT ------------------ */
+input, textarea{
+    width:100%;
+    padding:10px;
+    border:none;
+    border-radius:6px;
+    margin:10px 0;
+}
+button{
+    background:#ffd83e;
+    color:black;
+    padding:10px 20px;
+    border:none;
+    border-radius:6px;
+    cursor:pointer;
+}
+button:hover{
+    background:white;
+}
+
+/* ------------------ FOOTER ------------------ */
+footer{
+    text-align:center;
+    padding:15px;
+    background:#12093b;
+    margin-top:40px;
+}
+</style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#achievements">Achievements</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<!-- HOME -->
+<section id="home" class="hero">
+    <div class="hero-text">
+        <h1>Hello, I'm Hridaya Adep</h1>
+        <p>
+            A passionate Web Developer building modern websites and applications.
+            I specialize in HTML, CSS, JavaScript, Flutter, and Python-based AI projects.
+        </p>
+    </div>
+
+    <!-- Replace profile.jpg with your own image -->
+    <img src=https://img.freepik.com/free-vector/woman-with-long-brown-hair-pink-shirt_90220-2940.jpg alt="Profile Photo">
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+    <h2>About Me</h2>
+    <p>
+        I am a web and mobile app developer passionate about building technology solutions,
+        especially applications for accessibility and AI-powered tools.
+        My background includes strong foundations in HTML, CSS, JavaScript, Flutter, Python,
+        and machine learning. I enjoy learning new technologies and transforming ideas into reality.
+    </p>
+
+    <h3>🎓 Education</h3>
+    <p>
+        Bachelor's Degree in Computer Science / IT (or Diploma / Certification)
+    </p>
+
+    <h3>💼 Experience</h3>
+    <p>
+        – Freelance Web Developer <br>
+        – Flutter Mobile App Developer <br>
+        – AI Assistant Projects (OCR, Object Detection, Voice Control)
+    </p>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+    <h2>Skills</h2>
+    <div class="skills">
+        <span>HTML5</span>
+        <span>CSS3</span>
+        <span>JavaScript</span>
+        <span>Flutter</span>
+        <span>Python</span>
+        <span>AI & ML</span>
+        <span>Object Detection</span>
+        <span>OCR</span>
+        <span>API Integration</span>
+    </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+    <h2>Projects</h2>
+
+    <div class="projects">
+
+        <div class="card">
+            <h3>Tic-Tac-Toe Game</h3>
+            <p>Built using HTML, CSS, and JavaScript with interactive gameplay logic.</p>
+        </div>
+
+        <div class="card">
+            <h3>Weather App</h3>
+            <p>
+                Real-time weather application using OpenWeather API, showing temperature,
+                location search, and current condition details.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Blind Assistant App</h3>
+            <p>
+                AI-powered mobile app for visually impaired users using object detection,
+                voice commands, and OCR reading.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Portfolio Website</h3>
+            <p>
+                Responsive personal website showcasing skills, achievements, and projects.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<!-- ACHIEVEMENTS -->
+<section id="achievements">
+    <h2>Achievements</h2>
+    <ul>
+        <li>✅ Built multiple AI-powered accessibility apps</li>
+        <li>✅ Completed Flutter project for visually impaired users</li>
+        <li>✅ Created responsive websites and web apps</li>
+        <li>✅ Trained deep learning models for image classification</li>
+    </ul>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+    <h2>Contact Me</h2>
+
+    <input type="text" placeholder="Your Name">
+    <input type="email" placeholder="Your Email">
+    <textarea placeholder="Message"></textarea>
+    <button onclick="alert('Message sent successfully!')">Send Message</button>
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2025 Hridaya Adep | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
